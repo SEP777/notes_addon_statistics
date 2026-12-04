@@ -1,0 +1,9 @@
+{
+    "id": "statistik",
+    "name": "Statistik",
+    "description": "Zeigt in Diagrammen, wie voll deine Ordner sind und wie viel Platz Texte und Dateien belegen.",
+    "version": "0.1.0",
+    "requires": "^1.0",
+    "permissions": ["notes.read"],
+    "per_user": true
+}
